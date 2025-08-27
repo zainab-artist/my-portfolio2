@@ -23,9 +23,6 @@
 ##  Reflection
 This project helped me deepen my React skills and learn advanced concepts like state management, animations, and responsive design.
 
-##  Live URL
-https://my-portfolio2.vercel.app
-
 ##  Contact
 - GitHub: [zainab-artist](https://github.com/zainab-artist)
 - Project Link: https://my-portfolio2-git-main-zainab-haidaris-projects.vercel.app/
